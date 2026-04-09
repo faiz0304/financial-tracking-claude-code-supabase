@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -E '[0-9]+-supabase-integration$')",
+      "Bash(grep -E '^[0-9]+-supabase-integration$')",
+      "Bash(dir D:\\\\PIAIC\\\\projects\\\\FT\\\\specs\\\\1-supabase-integration:*)",
+      "Bash(dir D:\\\\PIAIC\\\\projects\\\\FT\\\\specs\\\\1-supabase-integration\\\\checklists:*)"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "supabase"
+  ]
+}

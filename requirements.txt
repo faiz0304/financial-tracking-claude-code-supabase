@@ -1,0 +1,5 @@
+supabase==2.10.0
+psycopg2-binary==2.9.9
+pytest==8.3.2
+python-dotenv==1.0.1
+cryptography==43.0.0
